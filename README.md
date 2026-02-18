@@ -16,7 +16,7 @@ Ingeniero Químico especializado en transformar datos industriales en decisiones
 ![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54) ![R](https://img.shields.io/badge/r-%23276DC3.svg?style=for-the-badge&logo=r&logoColor=white) ![SQL](https://img.shields.io/badge/SQL-000?style=for-the-badge&logo=postgresql) ![AWS](https://img.shields.io/badge/AWS-%23FF9900.svg?style=for-the-badge&logo=amazon-aws&logoColor=white) ![Power Bi](https://img.shields.io/badge/power_bi-F2C811?style=for-the-badge&logo=microsoftpowerbi&logoColor=black)
 
 ## 📈 Proyectos Destacados
-* 🏦 **[Machine Learning Projects](https://github.com/Alphatropy/Machine-Learning-Projects):** Segmentación del S&P 500 y predicción de marketing financiero.
+* 🏦 **[Machine Learning Projects](https://github.com/Alphatropy/Machine-Learning):** Segmentación del S&P 500 y predicción de marketing financiero.
 * 🏭 **Sensores Virtuales:** (Próximamente) Modelado de variables críticas en planta de producción.
 
 
