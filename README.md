@@ -17,7 +17,7 @@ Ingeniero Químico especializado en transformar datos industriales en decisiones
 
 ## 📈 Proyectos Destacados
 * 🏦 **[Machine Learning Projects](https://github.com/Alphatropy/Machine-Learning):** Segmentación del S&P 500 y predicción de marketing financiero.
-* 🏭 **Sensores Virtuales:** (Próximamente) Modelado de variables críticas en planta de producción.
+* 🏭 **Sensores Virtuales:** Modelado de variables críticas en planta de producción.
 
 
 ## 📫 Contacto
